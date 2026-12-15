@@ -59,7 +59,7 @@ python step6_plot_mydata.py
 
 **สรุปผล:** เมื่อใช้ `k = 2` ได้ค่า Silhouette (`0.5628`) และ Davies-Bouldin (`0.9027`) ที่แยกกลุ่มได้ดีกว่า `k = 5` (`0.1730` และ `1.1977`) โดยข้อมูลส่วนใหญ่ (`7,673` จาก `8,064` แถว) อยู่ใน Cluster 0 และมี `391` แถวแยกเป็นอีกกลุ่มหนึ่ง
 
-![K-Means Clusters k=2 vs k=5](pca_kmeans_k2_vs_k5.png)
+![K-Means Clusters k=2 vs k=5](figures/pca_kmeans_k2_vs_k5.png)
 
 | **กราฟ PCA เปรียบเทียบ K-Means (`k = 2`) และ K-Means (`k = 5`)**<br>ข้อมูลกระจุกตัวหนาแน่นใกล้จุดศูนย์กลางและมีหางกระจายยาวตามแนวแกน โดย PCA 2 มิติอธิบายความแปรปรวนรวมได้ 81.78% |
 | :--- |
@@ -108,12 +108,12 @@ python step6_plot_mydata.py
 
 **ข้อสรุป:** การใช้ `k-means++` ร่วมกับ `n_init = 10` หรือ `20` ให้ความแปรปรวนข้าม seed ต่ำมาก (`inertia std` น้อยกว่า `1.0`) ในขณะที่การสุ่มเริ่มต้นแบบ `random` มีความแกว่งมากกว่า
 
-![Grid Search Scaler and k](9_tuning_scaler_k.png)
+![Grid Search Scaler and k](figures/9_tuning_scaler_k.png)
 
 | **เปรียบเทียบ Scaler และจำนวนคลัสเตอร์ `k`**<br>แสดงค่า Silhouette, Inertia และเวลาประมวลผลของ `standard`, `minmax` และ `robust` เมื่อ `k = 2` ถึง `6` |
 | :--- |
 
-![Stability over 10 Seeds](11_tuning_stability.png)
+![Stability over 10 Seeds](figures/11_tuning_stability.png)
 
 | **ความเสถียรเมื่อทดสอบ 10 Seeds**<br>แสดงค่าเฉลี่ยและส่วนเบี่ยงเบนมาตรฐานของ Inertia และ Silhouette ตาม `init` และ `n_init` (ใช้ `standard` scaler, `k = 5`) |
 | :--- |
