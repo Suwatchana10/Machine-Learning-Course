@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+LAYING,1.0,1.0,1.0,108.0
+SITTING,1.0,1.0,1.0,98.0
+STANDING,1.0,1.0,1.0,107.0
+WALKING,1.0,1.0,1.0,99.0
+WALKING_DOWNSTAIRS,1.0,1.0,1.0,84.0
+WALKING_UPSTAIRS,1.0,1.0,1.0,94.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,590.0
+weighted avg,1.0,1.0,1.0,590.0
