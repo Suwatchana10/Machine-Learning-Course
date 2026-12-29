@@ -232,7 +232,16 @@ py -3.10 -m venv .venv
 ![กราฟความลึกของต้นไม้](result_plot/05_depth_curve.png)
 
 ## 9.2 ประสิทธิภาพการจำแนก (Classification Performance)
+
 แสดงผลการจำแนกกิจกรรมของโมเดลก่อนปรับแต่งพารามิเตอร์ โดยเปรียบเทียบค่ากิจกรรมจริงกับค่าที่โมเดลทำนาย
+
+![Confusion Matrix เบื้องต้น](result_plot/06_confusion_matrix_baseline.png)
+
+**Confusion Matrix หลังปรับแต่งพารามิเตอร์**
+
+แสดงผลการจำแนกกิจกรรมของโมเดลหลังจากปรับแต่งพารามิเตอร์แล้ว
+
+![Confusion Matrix หลังปรับแต่ง](result_plot/06_confusion_matrix_tuned.png)
 
 
 ---
